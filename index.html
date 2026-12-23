@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temple Devotee FAQ Assistant</title>
+  <meta
+    name="description"
+    content="Instant answers to frequently asked Temple questions about darshan, pujas, priest services, archana, prasadam, facilities, and community programs."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Landing page wrapper (automatically hidden when loaded with ?mode=inline for iframe embeds) -->
+  <div id="landing-shell" class="landing-shell">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-badge">Zero-Cost Static FAQ Assistant</div>
+        <h1 id="page-title">Temple Devotee FAQ Assistant</h1>
+        <p id="page-subtitle" class="hero-subtitle">
+          Quick answers for darshan, pujas, priest services, facilities, and more.
+        </p>
+        <div class="hero-actions">
+          <button id="hero-open-chat" class="btn-primary" type="button">
+            Open Chat Assistant
+          </button>
+          <a href="#browse-topics" class="btn-secondary">Browse Topics</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section id="browse-topics" class="topics-section" aria-labelledby="topics-heading">
+        <div class="section-header">
+          <h2 id="topics-heading">Browse FAQ Topics</h2>
+          <p>Click any topic or question below to open the answer directly in the chat widget.</p>
+        </div>
+        <div id="topic-cards" class="topic-grid" aria-live="polite">
+          <!-- Populated dynamically from faqs.json -->
+        </div>
+      </section>
+
+      <section class="info-strip">
+        <div class="info-card">
+          <h3>Need Direct Assistance?</h3>
+          <p>
+            For facility requests or questions not covered here, call
+            <a href="tel:7035941219">703-594-1219</a> or email
+            <a href="mailto:facilities@svlotustemple.org">facilities@svlotustemple.org</a>.
+          </p>
+        </div>
+        <div class="info-card">
+          <h3>100% Static &amp; Private</h3>
+          <p>
+            Powered by client-side fuzzy matching against <code>faqs.json</code>—no external APIs,
+            no tracking, and free to host on GitHub Pages, Cloudflare Pages, or Firebase Hosting.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Floating Chat Widget Root -->
+  <div id="faq-widget-root" class="faq-widget-root" aria-live="polite">
+    <button
+      id="faq-launcher"
+      class="faq-launcher"
+      type="button"
+      aria-label="Open Temple FAQ chat"
+      aria-expanded="false"
+      aria-controls="faq-panel"
+    >
+      <span class="launcher-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+      </span>
+      <span class="launcher-label">Ask a Question</span>
+    </button>
+
+    <section
+      id="faq-panel"
+      class="faq-panel"
+      role="dialog"
+      aria-label="Temple FAQ Chat Assistant"
+      aria-hidden="true"
+    >
+      <header class="faq-header">
+        <div class="faq-header-info">
+          <div class="faq-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M12 3c-2 3.2-3.5 5.6-3.5 8.5A3.5 3.5 0 0 0 12 15a3.5 3.5 0 0 0 3.5-3.5C15.5 8.6 14 6.2 12 3zm-6.5 6c-.5 2.5.4 5.3 2.7 6.8A5.8 5.8 0 0 0 12 17a5.8 5.8 0 0 0 3.8-1.2c2.3-1.5 3.2-4.3 2.7-6.8-1.2 1.8-2.3 3-3.5 3.7a4.9 4.9 0 0 1-6 0C7.8 12 6.7 10.8 5.5 9zM4 17.5c2.2 1.6 5 2.5 8 2.5s5.8-.9 8-2.5c-2.2.4-5 .7-8 .7s-5.8-.3-8-.7z"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="faq-header-title">Temple FAQ Helper</h2>
+            <p class="faq-header-status" id="faq-status-text">Instant answers &bull; Quick replies</p>
+          </div>
+        </div>
+        <div class="faq-header-actions">
+          <button
+            id="faq-topics-btn"
+            class="icon-btn"
+            type="button"
+            title="Show all topics"
+            aria-label="Show all topics"
+          >
+            Topics
+          </button>
+          <button
+            id="faq-reset-btn"
+            class="icon-btn"
+            type="button"
+            title="Restart chat"
+            aria-label="Restart chat"
+          >
+            &#8635;
+          </button>
+          <button
+            id="faq-close-btn"
+            class="icon-btn close-btn"
+            type="button"
+            title="Close chat"
+            aria-label="Close chat"
+          >
+            &times;
+          </button>
+        </div>
+      </header>
+
+      <div id="faq-messages" class="faq-messages" role="log" aria-live="polite"></div>
+
+      <div class="faq-composer-wrap">
+        <ul
+          id="faq-suggestions"
+          class="faq-suggestions"
+          role="listbox"
+          aria-label="Matching FAQ suggestions"
+          hidden
+        ></ul>
+
+        <form id="faq-form" class="faq-form" autocomplete="off">
+          <label for="faq-input" class="sr-only">Type your question</label>
+          <input
+            id="faq-input"
+            class="faq-input"
+            type="text"
+            placeholder="Ask about darshan, pujas, archana, halls..."
+            aria-autocomplete="list"
+            aria-controls="faq-suggestions"
+          />
+          <button class="faq-send-btn" type="submit" aria-label="Send question">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <script src="chat-widget.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,547 @@
+{
+  "meta": {
+    "title": "Temple Devotee FAQ Assistant",
+    "subtitle": "Quick answers for darshan, pujas, priest services, facilities, and more",
+    "contactPhone": "703-594-1219",
+    "contactEmail": "facilities@svlotustemple.org",
+    "source": "Converted from Sheet1 (28 public FAQs; internal staff notes excluded)"
+  },
+  "faqs": [
+    {
+      "id": 1,
+      "category": "Darshan & access",
+      "question": "Is upstairs darshan available today?",
+      "answer": "Upstairs darshan is offered in batches when construction conditions permit, mostly on weekends. Please confirm availability on the day of your visit.",
+      "keywords": [
+        "upstairs",
+        "darshan",
+        "today",
+        "open",
+        "available",
+        "batches",
+        "weekend",
+        "construction",
+        "upper level",
+        "second floor",
+        "main sanctum"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Darshan & access",
+      "question": "Can I perform 108 pradakshinas when upstairs darshan is open?",
+      "answer": "Generally, 108 pradakshinas are not permitted during limited upstairs darshan. Any exception requires Temple approval.",
+      "keywords": [
+        "108",
+        "pradakshina",
+        "pradakshinas",
+        "pradakshinam",
+        "circumambulation",
+        "rounds",
+        "upstairs",
+        "darshan",
+        "permission",
+        "approval"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Darshan & access",
+      "question": "When will regular upstairs darshan begin?",
+      "answer": "Regular upstairs darshan is tentatively expected between March and June 2027, subject to construction progress.",
+      "keywords": [
+        "regular",
+        "upstairs",
+        "darshan",
+        "begin",
+        "start",
+        "reopen",
+        "opening",
+        "construction",
+        "finished",
+        "2027",
+        "march",
+        "june",
+        "timeline"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Pujas & rituals",
+      "question": "What should I bring for a puja at the Temple?",
+      "answer": "Fruits and flowers are welcome but are not mandatory for most pujas. Please confirm whether your specific puja requires anything additional.",
+      "keywords": [
+        "bring",
+        "items",
+        "puja",
+        "pooja",
+        "samagri",
+        "fruits",
+        "flowers",
+        "materials",
+        "required",
+        "mandatory",
+        "supplies"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Pujas & rituals",
+      "question": "What ceremonies are available in memory of deceased parents?",
+      "answer": "Three options are available: (1) Hiranya Shraddham (Sankalpam), an annual ceremony at the Temple — $150; (2) Paarvana / Pinda Pradhanam, performed at the devotee’s home — $351; and (3) Swayam Pakam, offered in the names of deceased parents at the Temple — $31.",
+      "keywords": [
+        "deceased",
+        "parents",
+        "ancestors",
+        "memory",
+        "memorial",
+        "death anniversary",
+        "shraddham",
+        "shradh",
+        "hiranya",
+        "paarvana",
+        "pinda",
+        "pradhanam",
+        "swayam pakam",
+        "tarpanam",
+        "thithi",
+        "tithi",
+        "cost",
+        "fee"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Pujas & rituals",
+      "question": "Do Temple priests perform last rites?",
+      "answer": "No. Temple priests do not provide last-rites services.",
+      "keywords": [
+        "last rites",
+        "funeral",
+        "cremation",
+        "antyeshti",
+        "apara",
+        "karma",
+        "death",
+        "passing",
+        "priest"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Priest services",
+      "question": "Can I request a specific priest for my event?",
+      "answer": "You may express a preference, but a particular priest cannot be guaranteed. Assignments are generally confirmed closer to the event because of Temple needs and priest availability.",
+      "keywords": [
+        "specific",
+        "particular",
+        "preferred",
+        "priest",
+        "pujari",
+        "purohit",
+        "request",
+        "assign",
+        "language",
+        "event",
+        "booking"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "Priest services",
+      "question": "Can the Temple arrange nadaswaram music for a wedding?",
+      "answer": "No. The Temple does not provide nadaswaram musician-arrangement services.",
+      "keywords": [
+        "nadaswaram",
+        "nadaswar",
+        "music",
+        "musicians",
+        "mangala vadhyam",
+        "shehnai",
+        "wedding",
+        "marriage",
+        "band"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "Archana",
+      "question": "How do regular donors receive a complimentary archana?",
+      "answer": "Eligible regular donors may request a complimentary archana ticket by providing their registered contact number.",
+      "keywords": [
+        "donor",
+        "donors",
+        "regular donor",
+        "patron",
+        "complimentary",
+        "free",
+        "archana",
+        "ticket",
+        "phone number",
+        "registered"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "Pujas & rituals",
+      "question": "How long does each puja take?",
+      "answer": "Puja duration varies by the ceremony and the officiating priest. The Temple does not have a fixed duration for every puja.",
+      "keywords": [
+        "how long",
+        "duration",
+        "time",
+        "length",
+        "minutes",
+        "hours",
+        "puja",
+        "pooja",
+        "ceremony",
+        "estimate"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "Pujas & rituals",
+      "question": "Can I arrange Srinivasa Kalyanam at home or at the Temple?",
+      "answer": "Please specify whether you want a private Srinivasa Kalyanam at home, a private ceremony at the Temple, or to participate in the Temple’s monthly Kalyanam. Monthly Kalyanam is usually held on the fourth Saturday; the stated participation amount is $51.",
+      "keywords": [
+        "srinivasa",
+        "kalyanam",
+        "kalyana",
+        "venkateswara",
+        "balaji",
+        "home",
+        "private",
+        "monthly",
+        "fourth saturday",
+        "51",
+        "fee",
+        "sponsor"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "Priest services",
+      "question": "Can I speak with a priest about an auspicious date or time for a puja or wedding?",
+      "answer": "Yes. Please share your contact number, preferred language, and the service you are planning. We can pass your request to an appropriate priest, subject to availability.",
+      "keywords": [
+        "speak",
+        "talk",
+        "consult",
+        "priest",
+        "auspicious",
+        "muhurtham",
+        "muhurat",
+        "date",
+        "time",
+        "panchangam",
+        "wedding",
+        "puja",
+        "astrology"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "Priest services",
+      "question": "Can you transfer my call to a particular priest right now?",
+      "answer": "We cannot guarantee an immediate transfer. Please provide your contact details and the purpose of your call so we can relay your request to the priest.",
+      "keywords": [
+        "transfer",
+        "call",
+        "phone",
+        "connect",
+        "talk",
+        "priest",
+        "right now",
+        "immediately",
+        "direct",
+        "contact"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "Prasadam & food",
+      "question": "Does the Temple provide prasadam?",
+      "answer": "Yes. The Temple provides prasadam and also offers cafeteria and catering services.",
+      "keywords": [
+        "prasadam",
+        "prasad",
+        "food",
+        "cafeteria",
+        "canteen",
+        "kitchen",
+        "catering",
+        "lunch",
+        "dinner",
+        "eat",
+        "meals"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "Daily worship",
+      "question": "Why are the curtains closed during evening aradhana, and when does it take place?",
+      "answer": "On weekends, priests generally conduct aradhana upstairs and downstairs between 4:30 p.m. and 5:30 p.m. The curtains may remain closed during worship. Timing can vary.",
+      "keywords": [
+        "curtains",
+        "curtain",
+        "closed",
+        "evening",
+        "aradhana",
+        "aaradhana",
+        "4:30",
+        "5:30",
+        "worship",
+        "naivedyam",
+        "darshan closed",
+        "schedule"
+      ]
+    },
+    {
+      "id": 16,
+      "category": "Archana",
+      "question": "When is the next archana?",
+      "answer": "Archana is generally performed about every 20–30 minutes, depending on priest availability and worship schedules. Please check with reception for the next one.",
+      "keywords": [
+        "next",
+        "archana",
+        "timing",
+        "schedule",
+        "how often",
+        "frequency",
+        "wait",
+        "minutes",
+        "reception"
+      ]
+    },
+    {
+      "id": 17,
+      "category": "Archana",
+      "question": "Can I request an archana for a particular deity?",
+      "answer": "Yes. Please mention the deity during the sankalpam so the priest is aware of your request.",
+      "keywords": [
+        "archana",
+        "particular",
+        "specific",
+        "deity",
+        "god",
+        "goddess",
+        "sankalpam",
+        "shrine",
+        "request"
+      ]
+    },
+    {
+      "id": 18,
+      "category": "Pujas & rituals",
+      "question": "Does the Temple provide full head-shaving or tonsure services?",
+      "answer": "No. The Temple does not offer full head-shaving or tonsure services.",
+      "keywords": [
+        "head shaving",
+        "head-shaving",
+        "shave",
+        "shaving",
+        "tonsure",
+        "mundan",
+        "hair",
+        "barber",
+        "keshakhandana",
+        "baby hair"
+      ]
+    },
+    {
+      "id": 19,
+      "category": "Pujas & rituals",
+      "question": "How is the three-cut hair ceremony (Chowla Karma) performed at the Temple?",
+      "answer": "Please contact the Temple to confirm how the ceremonial three cuts are performed and what arrangements are required.",
+      "keywords": [
+        "three cut",
+        "three-cut",
+        "hair",
+        "ceremony",
+        "chowla",
+        "chudakarana",
+        "karma",
+        "mundan",
+        "baby",
+        "first haircut",
+        "scissors"
+      ]
+    },
+    {
+      "id": 20,
+      "category": "Pujas & rituals",
+      "question": "Can an Aayush Homam be held in the auditorium during cold or rainy weather?",
+      "answer": "Use of the auditorium may be considered in exceptional circumstances, subject to availability and Temple approval. The stage must be kept clean.",
+      "keywords": [
+        "aayush",
+        "ayush",
+        "homam",
+        "havan",
+        "fire",
+        "auditorium",
+        "indoor",
+        "cold",
+        "rainy",
+        "weather",
+        "stage"
+      ]
+    },
+    {
+      "id": 21,
+      "category": "Prasadam & food",
+      "question": "Where can I find the catering menu?",
+      "answer": "The catering menu and ordering information are available in the Catering Menu section of the Temple website.",
+      "keywords": [
+        "catering",
+        "menu",
+        "order",
+        "ordering",
+        "food",
+        "prices",
+        "items",
+        "cafeteria",
+        "prasadam",
+        "website"
+      ]
+    },
+    {
+      "id": 22,
+      "category": "Facilities & events",
+      "question": "Can I rent Temple facilities for an event?",
+      "answer": "Yes. Facilities available for events may include the auditorium, multipurpose hall, dining hall, meditation room, and classrooms, subject to availability and approval.",
+      "keywords": [
+        "rent",
+        "rental",
+        "book",
+        "booking",
+        "reserve",
+        "facility",
+        "facilities",
+        "auditorium",
+        "hall",
+        "multipurpose",
+        "dining",
+        "meditation room",
+        "classroom",
+        "venue",
+        "event"
+      ]
+    },
+    {
+      "id": 23,
+      "category": "Facilities & events",
+      "question": "How do I request use of a Temple facility?",
+      "answer": "Submit a Facility Use Request through the Temple website. For questions, call 703-594-1219 or email facilities@svlotustemple.org.",
+      "keywords": [
+        "request",
+        "facility",
+        "facilities",
+        "rent",
+        "book",
+        "hall",
+        "auditorium",
+        "contact",
+        "phone",
+        "email",
+        "703-594-1219",
+        "form",
+        "application"
+      ]
+    },
+    {
+      "id": 24,
+      "category": "Facilities & events",
+      "question": "What types of events can be held at the Temple?",
+      "answer": "Temple facilities may accommodate religious, cultural, educational, and community events. Eligibility, availability, and requirements depend on the venue and event.",
+      "keywords": [
+        "types",
+        "events",
+        "allowed",
+        "religious",
+        "cultural",
+        "educational",
+        "community",
+        "birthday",
+        "wedding",
+        "concert",
+        "dance",
+        "arangetram",
+        "venue"
+      ]
+    },
+    {
+      "id": 25,
+      "category": "Education & volunteering",
+      "question": "Does the Temple offer educational programs?",
+      "answer": "The Temple supports educational and community activities. Please check its website for the current programs and schedules.",
+      "keywords": [
+        "education",
+        "educational",
+        "programs",
+        "classes",
+        "balavihar",
+        "sloka",
+        "shloka",
+        "language",
+        "kids",
+        "children",
+        "youth",
+        "learning",
+        "schedule"
+      ]
+    },
+    {
+      "id": 26,
+      "category": "Education & volunteering",
+      "question": "Can I volunteer at the Temple?",
+      "answer": "Yes. Visit the Volunteer section of the Temple website to learn about available opportunities and submit a volunteer request.",
+      "keywords": [
+        "volunteer",
+        "volunteering",
+        "seva",
+        "help",
+        "service",
+        "opportunities",
+        "sign up",
+        "student hours",
+        "community service"
+      ]
+    },
+    {
+      "id": 27,
+      "category": "Community services",
+      "question": "Does the Temple offer a free medical clinic?",
+      "answer": "Yes. The Temple lists a free medical clinic among its community services. It is usually held on the third Sunday; check the Events section for current dates and details.",
+      "keywords": [
+        "medical",
+        "clinic",
+        "free",
+        "health",
+        "doctor",
+        "checkup",
+        "healthcare",
+        "third sunday",
+        "community service"
+      ]
+    },
+    {
+      "id": 28,
+      "category": "Prasadam & food",
+      "question": "May I bring homemade prasadam to leave at the Temple?",
+      "answer": "Devotees are encouraged not to bring home-cooked food for distribution or to leave at the Temple. Please check with Temple staff before bringing food offerings.",
+      "keywords": [
+        "homemade",
+        "home cooked",
+        "home-cooked",
+        "outside food",
+        "bring food",
+        "prasadam",
+        "offering",
+        "naivedyam",
+        "distribute",
+        "leave"
+      ]
+    }
+  ]
+}
